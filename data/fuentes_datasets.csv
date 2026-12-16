@@ -1,0 +1,5 @@
+modalidad,fuente,url,licencia,observaciones
+Imagen,PlantVillage,https://huggingface.co/datasets/mohanty/PlantVillage,CC BY-SA 3.0,Completar revisión y fecha
+Clima,NASA POWER,https://power.larc.nasa.gov/ o enlace SENAMHI correspondiente,Verificar condiciones de la fuente utilizada,Completar estación/coordenadas y fecha
+Texto,SENASA,https://www.gob.pe/senasa,Verificar por documento,Completar URL de cada PDF y fecha
+Audio,Reportes autorizados / OpenSLR73,https://www.openslr.org/73 (si se usa),CC BY-SA 4.0 para OpenSLR73; consentimiento para propios,"Completar procedencia, consentimiento y fecha"

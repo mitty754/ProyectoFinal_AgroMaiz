@@ -1,0 +1,9 @@
+AGROMAÍZ B2 — Paquete de datos y preparación
+1. Sube AgroMaiz_B2_Datos.zip a Mi unidad de Drive (sin extraer), o tenlo en tu PC.
+2. Abre Preparar_Datos_AgroMaiz.ipynb en Colab (se entrega también por separado) y ejecuta sus celdas en orden.
+3. El instalador conserva datos y notebooks existentes. Descarga los MP3 públicos si el servidor responde.
+4. Continúa con AgroMaiz_B2_Colab_V2.ipynb, sin volver a instalar si el entorno sigue funcionando.
+Incluye los dos PDF SENASA originales, clima NASA original, preguntas NLP propuestas (20 distintas, páginas físicas de PDF), notebook V2 sin cambios, rúbrica y fuentes.
+IMPORTANTE: NASA no es SENAMHI. El V2 descarga clima automáticamente y no utiliza clima_nasa.csv directamente. La evaluación NLP es una propuesta de anotación; revisar todas las páginas antes de usar.
+Los MP3 públicos no están incluidos porque no se pudo acceder a sus binarios desde el entorno de creación. Se suministra un descargador y tres enlaces directos de Radioteca; los materiales son complementarios, no equivalen a reportes fitosanitarios de campo. El equipo debe obtener grabaciones reales autorizadas, transcribirlas manualmente y completar data/evaluacion_audio.csv.
+Se incluyen diez WAV sintéticos (eSpeak, español latinoamericano) separados para demostración, no para afirmar rendimiento sobre agricultores. La opción de activarlos está deshabilitada por defecto.

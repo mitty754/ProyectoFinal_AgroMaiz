@@ -1,0 +1,1 @@
+Diez audios generados por síntesis de voz eSpeak es-la, con guiones originales de reportes agrícolas ficticios. No son testimonios, entrevistas ni reportes de campo reales. Sirven exclusivamente para una prueba controlada del pipeline. El CSV contiene los guiones de referencia; escucha y verifica su pronunciación. No presentar como evaluación de voz humana.
