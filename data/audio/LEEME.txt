@@ -1,0 +1,1 @@
+Aquí se guardarán los audios públicos o propios autorizados. Ejecuta el notebook Preparar_Datos para intentar descargarlos. No hay grabaciones reales incluidas en el ZIP. No mezcles las pruebas sintéticas con las métricas de voz real.
