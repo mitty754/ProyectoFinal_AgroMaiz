@@ -1,0 +1,78 @@
+{
+  "imagen": {
+    "clase": "Mancha gris",
+    "probabilidad": 0.9900505542755127,
+    "distribucion": {
+      "Mancha gris": 0.9900505542755127,
+      "Roya común": 2.87644343188731e-06,
+      "Tizón foliar del norte": 0.009936789982020855,
+      "Sana": 9.852725270320661e-06
+    }
+  },
+  "reporte_transcrito": "En esta parcelada de maíz encontré manchas grises a las ganas entre las nerviuras de varias hojas. Quisiera saber qué enfermeras podría ser.",
+  "consulta_integrada": "maíz Mancha gris ¿Qué síntomas foliares del maíz debo verificar? manchas grises En esta parcelada de maíz encontré manchas grises a las ganas entre las nerviuras de varias hojas. Quisiera saber qué enfermeras podría ser.",
+  "entidades_reporte": {
+    "enfermedad": [],
+    "plaga": [],
+    "síntoma": [
+      "manchas grises"
+    ]
+  },
+  "metodo_recuperacion": "tfidf",
+  "referencias_SENASA": [
+    {
+      "documento": "SENASA_maiz_choclo.pdf",
+      "pagina": 10,
+      "texto": "medida de prevención y control se recomienda realizar aspersiones con agua y con jabón, realizar un adecuado manejo de la fertilización, además del riego.  Control de la fertilización de las plantas. Para el control de plagas de insectos, se recomienda la liberación de controladores biológicos, SENASA cuenta con una lista de controladores biológicos para el cultivo de maíz choclo, el cual podría ser constantemente actualizado (ver anexo A1). Los grupos de enfermedades que atacan al cultivo de maíz choclo son:  Enfermedades de hojas: Roya de la hoja ( Puccinia sorghi), Mancha negra de la hoja (Cercospora maydis ) y Mancha parda de las hojas ( Helminthosporium sp ), éstas generan manchas en las hojas que van oscureciéndose con el tiempo, la incidencia de la enfermedad se acentúa en condiciones de lluvia y altas temperaturas.  Enfermedades de los granos: Pudrición de granos (Fusarium moniliforme y Gibberella zeae) y",
+      "entidades": {
+        "enfermedad": [
+          "roya",
+          "cercospora",
+          "fusarium"
+        ],
+        "plaga": [],
+        "síntoma": []
+      },
+      "score": 0.14602571288622795
+    },
+    {
+      "documento": "SENASA_maiz_amarillo.pdf",
+      "pagina": 11,
+      "texto": "GUÍA PARA LA IMPLEMENTACIÓN DE BUENAS PRÁCTICAS AGRÍCOLAS PARA EL CULTIVO DE MAIZ AMARILLO DURO 10 Los grupos de enfermedades que atacan al cultivo de maíz son:  Enfermedades de hojas: Roya de la hoja ( Puccinia sorghi), Mancha negra de la hoja (Cercospora maydis ) y Mancha parda de las hojas ( Helminthosporium sp ), éstas generan manchas en las hojas que van oscureciéndose con el tiempo, la incidencia de la enfermedad se acentúa en condiciones de lluvia y altas temperaturas.  Enfermedades de los granos: Pudrición de granos (Fusarium moniliforme y Gibberella zeae) y Pudrición del tallo (Diplodia zeae), estas enfermedades al atacar las mazorcas hacen que éstas no tengan valor comercial. Durante las primeras semanas de instalado el campo, el maíz puede sufrir el ataque de hongos ya sea a nivel de semillas o plántulas recién emergidas ocasionando los siguientes síntomas:  Fallas en la emergencia ",
+      "entidades": {
+        "enfermedad": [
+          "roya",
+          "cercospora",
+          "fusarium"
+        ],
+        "plaga": [],
+        "síntoma": []
+      },
+      "score": 0.12078438257538981
+    },
+    {
+      "documento": "SENASA_maiz_amarillo.pdf",
+      "pagina": 11,
+      "texto": "las mazorcas Para el control de plagas de insectos, se recomienda la liberación de controladores biológicos, SENASA cuenta con una lista de controladores biológicos para el cultivo de maíz el cual podría ser constantemente actualizado. (Ver anexo A1). 5.2. Uso y manejo de Agentes de Control Biológico (ACB) Insectos Benéficos Parasitoides Trichogramna sp. Es una microavispa endoparasitoide, es decir coloca su huevo dentro del huevo de los lepidópteros evitando la emergencia de larvas (Ejm.: Trichogramma exiguum parasita huevos de mazorquero del maíz).",
+      "entidades": {
+        "enfermedad": [],
+        "plaga": [],
+        "síntoma": []
+      },
+      "score": 0.10580135437441561
+    }
+  ],
+  "clima": {
+    "fecha": "2026-01-01",
+    "temperatura_media_C": 7.59,
+    "fuente": "NASA POWER",
+    "modelo": "GRU",
+    "ultimo_dato": "2025-12-31",
+    "alcance": "Predicción del día posterior al último dato disponible. No necesariamente es un pronóstico actual."
+  },
+  "advertencia": "Orientación académica. Confirmar los síntomas mediante evaluación en campo. Las probabilidades no representan certeza ni el clima prueba causalidad.",
+  "audio_prueba": {
+    "archivo": "sintetico_02.wav",
+    "procedencia": "sintetico"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "umbrales": {
+    "clip_model": "openai/clip-vit-base-patch32",
+    "clip_margin": 1.0,
+    "clip_min_group_score": 0.45,
+    "min_image_side": 48,
+    "min_spatial_std": 2.0,
+    "min_disease_score": 0.6,
+    "max_audio_seconds": 60,
+    "min_audio_seconds": 1.0,
+    "min_rms_dbfs": -50.0,
+    "min_voice_seconds": 0.6,
+    "min_voice_fraction": 0.1,
+    "vad_mode": 2,
+    "min_mean_logprob": -1.0,
+    "min_words": 2,
+    "max_compression_ratio": 2.4,
+    "max_word_fraction": 0.65,
+    "whisper_model": "openai/whisper-small",
+    "chunk_seconds": 25
+  },
+  "prompts_clip": {
+    "maiz": [
+      "a close-up photo of a corn maize leaf with visible veins, healthy or diseased",
+      "a photo of a long maize plant leaf with parallel veins and leaf spots"
+    ],
+    "otra_hoja": [
+      "a photo of a broad leaf of a potato, tomato or other non-maize plant",
+      "a photo of grass blades or a leaf of a different plant species"
+    ],
+    "sin_hoja": [
+      "a photo of a green plastic object, bottle, clothing or fabric",
+      "a solid green color or abstract green texture",
+      "a photo of a person, animal, building or everyday object",
+      "a photo of food, a corn cob or a landscape without a close-up leaf"
+    ]
+  },
+  "calibrado": false,
+  "notas": "Heurísticas iniciales. No garantizan especie ni inteligibilidad. Evaluar por separado del clasificador y WER anteriores."
+}

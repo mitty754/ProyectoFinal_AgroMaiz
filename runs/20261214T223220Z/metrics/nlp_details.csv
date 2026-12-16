@@ -1,0 +1,61 @@
+method,pregunta,hit@3,rr@3
+bow,¿Cuál es el nombre científico del agente de la roya de la hoja?,1,1.0
+bow,¿Cuál es la altura recomendada para aporcar el maíz amarillo?,0,0.0
+bow,¿Cuáles son los requisitos de calidad de una semilla de maíz?,0,0.0
+bow,¿Cuántos kilos de semilla de maíz choclo se usan por hectárea?,1,1.0
+bow,¿En qué meses se siembra el maíz choclo en la sierra baja y media?,1,0.5
+bow,¿En qué se basa un plan de fertilización del maíz?,1,1.0
+bow,¿Por qué son sensibles los primeros dos meses a las malezas?,1,1.0
+bow,¿Qué agentes biológicos parasitan huevos de lepidópteros?,1,1.0
+bow,¿Qué cultivos se recomiendan para rotar el maíz amarillo?,1,1.0
+bow,¿Qué daño provocan los pulgones del choclo?,0,0.0
+bow,¿Qué daños causa el gusano cogollero al maíz amarillo?,0,0.0
+bow,¿Qué enfermedades de hoja se mencionan para el maíz?,1,1.0
+bow,¿Qué hongos se asocian con la pudrición de granos del maíz?,1,0.5
+bow,¿Qué insectos transmiten virus en el maíz choclo?,0,0.0
+bow,¿Qué medidas preventivas se recomiendan para las enfermedades del maíz?,0,0.0
+bow,¿Qué síntomas presenta el maíz ante el ataque de hongos durante las primeras semanas?,1,1.0
+bow,¿Qué síntomas produce la deficiencia de nitrógeno en el choclo?,0,0.0
+bow,¿Qué síntomas produce la falta de fósforo en el choclo?,0,0.0
+bow,¿Qué temperatura del suelo favorece la siembra del maíz amarillo duro?,1,1.0
+bow,¿Qué temperaturas favorecen el crecimiento del maíz amarillo duro?,1,0.3333333333333333
+tfidf,¿Cuál es el nombre científico del agente de la roya de la hoja?,1,1.0
+tfidf,¿Cuál es la altura recomendada para aporcar el maíz amarillo?,0,0.0
+tfidf,¿Cuáles son los requisitos de calidad de una semilla de maíz?,1,0.5
+tfidf,¿Cuántos kilos de semilla de maíz choclo se usan por hectárea?,1,1.0
+tfidf,¿En qué meses se siembra el maíz choclo en la sierra baja y media?,1,1.0
+tfidf,¿En qué se basa un plan de fertilización del maíz?,1,1.0
+tfidf,¿Por qué son sensibles los primeros dos meses a las malezas?,1,1.0
+tfidf,¿Qué agentes biológicos parasitan huevos de lepidópteros?,1,1.0
+tfidf,¿Qué cultivos se recomiendan para rotar el maíz amarillo?,1,1.0
+tfidf,¿Qué daño provocan los pulgones del choclo?,1,1.0
+tfidf,¿Qué daños causa el gusano cogollero al maíz amarillo?,0,0.0
+tfidf,¿Qué enfermedades de hoja se mencionan para el maíz?,1,1.0
+tfidf,¿Qué hongos se asocian con la pudrición de granos del maíz?,1,1.0
+tfidf,¿Qué insectos transmiten virus en el maíz choclo?,0,0.0
+tfidf,¿Qué medidas preventivas se recomiendan para las enfermedades del maíz?,1,0.3333333333333333
+tfidf,¿Qué síntomas presenta el maíz ante el ataque de hongos durante las primeras semanas?,1,1.0
+tfidf,¿Qué síntomas produce la deficiencia de nitrógeno en el choclo?,1,1.0
+tfidf,¿Qué síntomas produce la falta de fósforo en el choclo?,1,0.5
+tfidf,¿Qué temperatura del suelo favorece la siembra del maíz amarillo duro?,1,0.5
+tfidf,¿Qué temperaturas favorecen el crecimiento del maíz amarillo duro?,1,0.5
+semantic,¿Cuál es el nombre científico del agente de la roya de la hoja?,0,0.0
+semantic,¿Cuál es la altura recomendada para aporcar el maíz amarillo?,1,0.5
+semantic,¿Cuáles son los requisitos de calidad de una semilla de maíz?,0,0.0
+semantic,¿Cuántos kilos de semilla de maíz choclo se usan por hectárea?,1,0.5
+semantic,¿En qué meses se siembra el maíz choclo en la sierra baja y media?,1,1.0
+semantic,¿En qué se basa un plan de fertilización del maíz?,0,0.0
+semantic,¿Por qué son sensibles los primeros dos meses a las malezas?,1,1.0
+semantic,¿Qué agentes biológicos parasitan huevos de lepidópteros?,1,1.0
+semantic,¿Qué cultivos se recomiendan para rotar el maíz amarillo?,1,1.0
+semantic,¿Qué daño provocan los pulgones del choclo?,1,0.5
+semantic,¿Qué daños causa el gusano cogollero al maíz amarillo?,1,1.0
+semantic,¿Qué enfermedades de hoja se mencionan para el maíz?,1,1.0
+semantic,¿Qué hongos se asocian con la pudrición de granos del maíz?,1,0.5
+semantic,¿Qué insectos transmiten virus en el maíz choclo?,1,1.0
+semantic,¿Qué medidas preventivas se recomiendan para las enfermedades del maíz?,1,1.0
+semantic,¿Qué síntomas presenta el maíz ante el ataque de hongos durante las primeras semanas?,1,1.0
+semantic,¿Qué síntomas produce la deficiencia de nitrógeno en el choclo?,1,1.0
+semantic,¿Qué síntomas produce la falta de fósforo en el choclo?,1,1.0
+semantic,¿Qué temperatura del suelo favorece la siembra del maíz amarillo duro?,1,0.3333333333333333
+semantic,¿Qué temperaturas favorecen el crecimiento del maíz amarillo duro?,1,0.5

@@ -1,0 +1,36 @@
+{
+  "estado_reporte": "sin_entradas_validas",
+  "validacion_imagen": {
+    "estado": "rechazado",
+    "valido": false,
+    "mensaje": "Imagen uniforme, sin detalle foliar suficiente.",
+    "detalle_espacial": 0.0
+  },
+  "validacion_audio": {
+    "estado": "rechazado",
+    "valido": false,
+    "mensaje": "Silencio o volumen insuficiente. Graba nuevamente.",
+    "duracion_s": 2.0,
+    "rms_dbfs": -240.0,
+    "fraccion_saturada": 0.0
+  },
+  "imagen": null,
+  "reporte_transcrito": "",
+  "consulta_integrada": "",
+  "entidades_reporte": {
+    "enfermedad": [],
+    "plaga": [],
+    "síntoma": []
+  },
+  "metodo_recuperacion": "tfidf",
+  "referencias_SENASA": [],
+  "clima": {
+    "fecha": "2026-01-01",
+    "temperatura_media_C": 7.59,
+    "fuente": "NASA POWER",
+    "modelo": "GRU",
+    "ultimo_dato": "2025-12-31",
+    "alcance": "Predicción del día posterior al último dato disponible. No necesariamente es un pronóstico actual."
+  },
+  "advertencia": "Orientación académica. Filtros no calibrados; confirma especie, síntomas y transcripción. El clima es contexto independiente."
+}

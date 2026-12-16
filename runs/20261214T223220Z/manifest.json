@@ -1,0 +1,313 @@
+{
+  "run_id": "20261214T223220Z",
+  "seed": 42,
+  "quick": false,
+  "python": "3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]",
+  "packages": {
+    "tensorflow": "2.21.0",
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.6.1",
+    "torch": "2.14.1+cu130",
+    "transformers": "4.57.6",
+    "sentence-transformers": "5.7.0",
+    "gradio": "5.50.0",
+    "pypdf": "6.21.4",
+    "jiwer": "4.0.0",
+    "librosa": "0.11.0"
+  },
+  "image": {
+    "source": "https://huggingface.co/datasets/mohanty/PlantVillage",
+    "revision": "9e97599",
+    "train": 2216,
+    "validation": 563,
+    "test": 794,
+    "size": 160,
+    "batch": 32,
+    "lr_frozen": 0.001,
+    "lr_finetuning": 1e-05,
+    "selected": "image_finetuned.keras"
+  },
+  "climate": {
+    "source": "NASA POWER",
+    "start": "2015-01-01 00:00:00",
+    "end": "2025-12-31 00:00:00",
+    "window": 30,
+    "selected": "GRU"
+  },
+  "text": {
+    "encoder": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+    "pdfs": [
+      {
+        "file": "SENASA_maiz_amarillo.pdf",
+        "sha256": "53c29b6b076703d42989358e442309eff4d09fdc5591f6493f5a1032a2d675b2"
+      },
+      {
+        "file": "SENASA_maiz_choclo.pdf",
+        "sha256": "e6760f322cea5d4e33f2d58bee49871663c9158e636a518f221e8f7e97ead6b8"
+      }
+    ],
+    "chunks": 648,
+    "evaluation_done": true
+  },
+  "audio": {
+    "model": "openai/whisper-small",
+    "evaluation_done": true,
+    "evaluation_human_done": false,
+    "evaluation_synthetic_done": true,
+    "compared_models": [
+      "openai/whisper-tiny",
+      "openai/whisper-small"
+    ]
+  },
+  "artifacts": [
+    {
+      "path": "experiments.csv",
+      "sha256": "5fa5b520d236cb4c29f77e2dfffd7d8e99ad023ab81e8f97f2e1c42ddb03f81b"
+    },
+    {
+      "path": "metrics/GRU_history.csv",
+      "sha256": "4314d6281e34240c3a8d525bddff308681b80039d355dcf6f9e482a47964d8ec"
+    },
+    {
+      "path": "metrics/LSTM_history.csv",
+      "sha256": "1178a035254dd9d9e2ff0979294dd92f770ad2061e863ea658ad82972004011e"
+    },
+    {
+      "path": "metrics/SimpleRNN_history.csv",
+      "sha256": "62a5fa9d47493dee69241d31eebdde39669e3bd418b9f6b936c99c176ccd18ab"
+    },
+    {
+      "path": "metrics/audio_comparacion.png",
+      "sha256": "9fb4538f6e24e70dd595f549cb98d53955f442709d22c65d4e19ff76414d034d"
+    },
+    {
+      "path": "metrics/audio_comparison.csv",
+      "sha256": "4987c0280e9a3d091a2a3311743d5b5254cf91751de345276234251ce19c954b"
+    },
+    {
+      "path": "metrics/audio_details.csv",
+      "sha256": "92ef88b27a81ce9b72ae3e4604928eb0516787e149dde596eee69af1837204d1"
+    },
+    {
+      "path": "metrics/audio_exploracion.png",
+      "sha256": "065567c5170072e2e2c2ce3e9ba74bdb8ae833792b670b5524e8be1c09ff63b2"
+    },
+    {
+      "path": "metrics/aumentacion.png",
+      "sha256": "11d137027d7eb46c19ea75aaf221a13d0e1ba142f9426fcd948838ffced9585b"
+    },
+    {
+      "path": "metrics/clima_comparacion.png",
+      "sha256": "780743f10c55d842e62512cb640172bdc3c59ed101d5da8c87e18009d2eeeda0"
+    },
+    {
+      "path": "metrics/clima_exploracion.png",
+      "sha256": "7f1f1398febcafbcfe6ef3021df05a08673d9c79cef7de595b273fb9d13802be"
+    },
+    {
+      "path": "metrics/clima_residuos.csv",
+      "sha256": "1fd99ba6d0a8389d7e404e8c24682d2e3bd95c9a349acc9b9e147b05c317bb0a"
+    },
+    {
+      "path": "metrics/clima_residuos.png",
+      "sha256": "95d2441f7667d987be6e93d5ff3ae1357c49f13c57c69b8f685e90334a157da9"
+    },
+    {
+      "path": "metrics/climate_comparison.csv",
+      "sha256": "671908458f7738984164ee640d811ba755600f5974306595525c7d269078df5a"
+    },
+    {
+      "path": "metrics/climate_test.png",
+      "sha256": "e865893dc1f87eaacd68651da37dc87cf9d6853cb3937a419e4de6a1d67dbf4f"
+    },
+    {
+      "path": "metrics/comparacion_imagen.png",
+      "sha256": "f66c3ca9984b901d97ef4ba02854dbbd648d00afc0cb21a7284744f64c1b98df"
+    },
+    {
+      "path": "metrics/distribucion_dataset.csv",
+      "sha256": "6812b34df50df4d3cd5bf7a4987989b0ad0c105044c21edd2c46e95700618138"
+    },
+    {
+      "path": "metrics/distribucion_imagenes.png",
+      "sha256": "5cfa82cc6d59ed82bc8de1009e585cb860093a4f413acccf22b5eff4d6c78373"
+    },
+    {
+      "path": "metrics/finetuned_confusion.png",
+      "sha256": "717b8370f388d0be7d53b3fdb914f863e7e06cf00628c52b6efb6c0df86ae60d"
+    },
+    {
+      "path": "metrics/finetuned_history.csv",
+      "sha256": "d1c8ef563c2e969a34b86c6a71407f4a465f355fd2d20f8490640d8333a86f8d"
+    },
+    {
+      "path": "metrics/finetuned_learning.png",
+      "sha256": "1cd7924ab95a7f6e6895457e6a02933a02f698f47858fee3e52b135fd568cbe4"
+    },
+    {
+      "path": "metrics/finetuned_report.json",
+      "sha256": "9578e84b1355c5675151d76cbbcefcf3dfcf5522c46dacf850bb624ffaa89c53"
+    },
+    {
+      "path": "metrics/frozen_confusion.png",
+      "sha256": "eabe7f4b9de2f98d4fb1ca4edc98dcfa011a69794c9b8deb83dbc3cf22a04265"
+    },
+    {
+      "path": "metrics/frozen_history.csv",
+      "sha256": "e3200a69ed4e4789a3a535fabeb800a8b6165cbb9334620a3981aed2201b47ae"
+    },
+    {
+      "path": "metrics/frozen_learning.png",
+      "sha256": "fc02f33e11d61e5d77f890feb31bb81526c050dc31ce0b1e31701fd3e2ad2886"
+    },
+    {
+      "path": "metrics/frozen_report.json",
+      "sha256": "91b18d0016dcc61fa6c6c142ae021a6210613e704ccbfc5a3a71b6ecc418aadd"
+    },
+    {
+      "path": "metrics/image_comparison.csv",
+      "sha256": "ec2eed5b691c44fc605eb7175ba5d83c6dcd2cc8995ef2a41fee5da1e34e6219"
+    },
+    {
+      "path": "metrics/muestras_dataset.png",
+      "sha256": "2bc662bb4c6b1a2fa6708c47a2967133794727f781a4beec0bc132677089c24f"
+    },
+    {
+      "path": "metrics/nlp_comparacion.png",
+      "sha256": "c08ee9c3053f1e8403b57a8c9a1004af5d72775032fe31072ac98ad30f63499c"
+    },
+    {
+      "path": "metrics/nlp_comparison.csv",
+      "sha256": "f55a49449ac39b8f39e703563db55da9029d8a557191752aff3fa68fda79d8d2"
+    },
+    {
+      "path": "metrics/nlp_details.csv",
+      "sha256": "06b43b2dafca4f8af765543e7bfc2302cecc72814d22dcf987df4ec37820df64"
+    },
+    {
+      "path": "metrics/nlp_frecuencias.png",
+      "sha256": "8f1c3af29a978888d3bdde88c12e32e32647161092cdde1a19343b0c91be5f71"
+    },
+    {
+      "path": "metrics/plantvillage_excluidas.csv",
+      "sha256": "0e26de3c78441b55f815de57d0e064bd2b366a3084daeff77533198138a835cb"
+    },
+    {
+      "path": "metrics/plantvillage_manifest.csv",
+      "sha256": "de662a18992412090f6c5de83e97120d66b3de7d091a7d5e7c22963b9f12db77"
+    },
+    {
+      "path": "metrics/plantvillage_split_audit.json",
+      "sha256": "6211e8622aee182682ea5b49a30005aa792b99654f7c8dd2b04933844d4363cb"
+    },
+    {
+      "path": "metrics/plantvillage_test.csv",
+      "sha256": "da1c1498d0dd923c2920aa89964b20d38e6e2b3f111a57b2a28673276d4245f1"
+    },
+    {
+      "path": "metrics/plantvillage_train.csv",
+      "sha256": "7d19653f73bc40aa18bdc25221d405ee24e5bb850cb35d36578ef3f3c8ab0646"
+    },
+    {
+      "path": "metrics/plantvillage_validation.csv",
+      "sha256": "703187769c669391df53f876210a356a40cc6a29d2651ef33467255a3a045d65"
+    },
+    {
+      "path": "metrics/predicciones_imagen.png",
+      "sha256": "e38a290054e795e4617d8ab8259a3932ce7ca371b4169b1a80c56681779d7ec2"
+    },
+    {
+      "path": "metrics/scratch_confusion.png",
+      "sha256": "604c1109cebe73ff469dbe24403212297259ec7bc4dc484830b334f1a889ea11"
+    },
+    {
+      "path": "metrics/scratch_history.csv",
+      "sha256": "d95f6983ca2ea586be22de41f4385df5236f24b2dd14732c1e3abeac98bc8844"
+    },
+    {
+      "path": "metrics/scratch_learning.png",
+      "sha256": "39fa16d49288a8601c2c5c7d7989615d6505b9557a3cf005442163096a3f094a"
+    },
+    {
+      "path": "metrics/scratch_report.json",
+      "sha256": "7f7ca9266e90593d78b06a52a89450dff8471dc7166183dc0ee3a3a99716c608"
+    },
+    {
+      "path": "models/GRU.keras",
+      "sha256": "287dfb5faf8c1e16906e59584bebce12a1249408729d5426b7956a6c9b30993b"
+    },
+    {
+      "path": "models/LSTM.keras",
+      "sha256": "d28eafd41be88f406170b49437b8c5ee056264b0833d2c42d231b41c2f077492"
+    },
+    {
+      "path": "models/SimpleRNN.keras",
+      "sha256": "d1539968cf4cd70239232bc7185ea380a22bf1349030b9776b5b2231f4a4a280"
+    },
+    {
+      "path": "models/bow.joblib",
+      "sha256": "de10770038c8e17024dc0d89abca5c852e9b07fbd7e648111cc9a9a5f5880149"
+    },
+    {
+      "path": "models/climate_config.json",
+      "sha256": "f3aa32a8b82247e07d2f360b2bc71038f0f8fec222eeb07ec4aa5cbb8c2c699d"
+    },
+    {
+      "path": "models/climate_history.csv",
+      "sha256": "0898bea7b6b2e6ee3d552c72b9cd4aa55daef9e302eaedabc002751de67c5a54"
+    },
+    {
+      "path": "models/climate_scaler.joblib",
+      "sha256": "383c51c0b3fa438a29eb9e0a5271c2dfe3b5c447bc4f62293349bc240c3ce6af"
+    },
+    {
+      "path": "models/corpus.csv",
+      "sha256": "75f2f85da2d26c64789016904d615c36984d67c6018693d1e12981146ebc9509"
+    },
+    {
+      "path": "models/corpus_entidades.csv",
+      "sha256": "18a2058b5479efc6dd8bdfac3e1361a4a66555fbddbde94d7bea1b0f29595133"
+    },
+    {
+      "path": "models/embeddings.npy",
+      "sha256": "98e4931a67f2b730b7ad26487a260183acb4ef1320e1dd6c7ba2347212a6ef4a"
+    },
+    {
+      "path": "models/image_config.json",
+      "sha256": "1b582a3500a793b03ed3ba1a33df2b466f361410cd76df81ef04410500f8b9f3"
+    },
+    {
+      "path": "models/image_finetuned.keras",
+      "sha256": "5606776dd4e90be171a87e7533a5d572e68b2cbb083bd95d558d4ca4bb050574"
+    },
+    {
+      "path": "models/image_frozen.keras",
+      "sha256": "432a36eea154e9d4c83dc1e9e0de0e624f7e22f21d1636de184c4025737b29d7"
+    },
+    {
+      "path": "models/image_scratch.keras",
+      "sha256": "66d3d14d83dc42001f7f894c479e3d1b7edab9e1d3697cee34d9ef2ea3147194"
+    },
+    {
+      "path": "models/tfidf.joblib",
+      "sha256": "10f590801d2ba521e5a3ab2baaa23f25ac1bdf1873ac9dfcf1d6270c690b4101"
+    },
+    {
+      "path": "validacion_v3/config_validadores.json",
+      "sha256": "aca0205514e262dea4e12db23d02723093c92fd9576349d1299284589d420f05"
+    },
+    {
+      "path": "validacion_v3/prueba_multimodal_v3.json",
+      "sha256": "ead1871067947857c6464ef335a1c592cfd3c723df321dc162b1b135fd7d8502"
+    },
+    {
+      "path": "validacion_v3/prueba_rechazo_v3.json",
+      "sha256": "7ed86597fe8d18c7ccdd1a247ea44433bb9d59d4b315a59faeb4b0110734ddf4"
+    },
+    {
+      "path": "validacion_v3/pruebas_validadores.csv",
+      "sha256": "fd1e290a8ef4d2a4ba693167955235eaf4b4126e0583e83d96bea1eda0bb1edc"
+    }
+  ]
+}

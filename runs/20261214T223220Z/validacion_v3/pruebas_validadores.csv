@@ -1,0 +1,3 @@
+modalidad,caso,esperado_valido,estado,aceptado,acierto,mensaje
+imagen,verde uniforme (control generado),False,rechazado,False,True,"Imagen uniforme, sin detalle foliar suficiente."
+audio,silencio (control generado),False,rechazado,False,True,Silencio o volumen insuficiente. Graba nuevamente.

@@ -1,0 +1,305 @@
+{
+  "run_id": "20261212T222051Z",
+  "seed": 42,
+  "quick": false,
+  "python": "3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]",
+  "packages": {
+    "tensorflow": "2.21.0",
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.6.1",
+    "torch": "2.14.1+cu130",
+    "transformers": "4.57.6",
+    "sentence-transformers": "5.7.0",
+    "gradio": "5.50.0",
+    "pypdf": "6.21.4",
+    "jiwer": "4.0.0",
+    "librosa": "0.11.0"
+  },
+  "image": {
+    "source": "https://huggingface.co/datasets/mohanty/PlantVillage",
+    "revision": "9e97599",
+    "train": 2216,
+    "validation": 563,
+    "test": 794,
+    "size": 160,
+    "batch": 32,
+    "lr_frozen": 0.001,
+    "lr_finetuning": 1e-05,
+    "selected": "image_finetuned.keras"
+  },
+  "climate": {
+    "source": "NASA POWER",
+    "start": "2015-01-01 00:00:00",
+    "end": "2025-12-31 00:00:00",
+    "window": 30,
+    "selected": "GRU"
+  },
+  "text": {
+    "encoder": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+    "pdfs": [
+      {
+        "file": "SENASA_maiz_amarillo.pdf",
+        "sha256": "53c29b6b076703d42989358e442309eff4d09fdc5591f6493f5a1032a2d675b2"
+      },
+      {
+        "file": "SENASA_maiz_choclo.pdf",
+        "sha256": "e6760f322cea5d4e33f2d58bee49871663c9158e636a518f221e8f7e97ead6b8"
+      }
+    ],
+    "chunks": 648,
+    "evaluation_done": true
+  },
+  "audio": {
+    "model": "openai/whisper-small",
+    "evaluation_done": true,
+    "evaluation_human_done": false,
+    "evaluation_synthetic_done": true,
+    "compared_models": [
+      "openai/whisper-tiny",
+      "openai/whisper-small"
+    ]
+  },
+  "artifacts": [
+    {
+      "path": "experiments.csv",
+      "sha256": "7487ffe02d1d70226ae52d39e61a80e77b68aad791728b0f04b4f98ee4005fff"
+    },
+    {
+      "path": "metrics/GRU_history.csv",
+      "sha256": "631ef0669e8bef8aab1d21c2bc7842434791a11743e921cf15e0a07a86d61d59"
+    },
+    {
+      "path": "metrics/LSTM_history.csv",
+      "sha256": "119012e00678b32c2e10e2e85ac6ecca57e92dc4148cffe052590423a63e72e6"
+    },
+    {
+      "path": "metrics/SimpleRNN_history.csv",
+      "sha256": "44a7525ada298428fcc0d27f13532d2a1a4750b768cb227f67c9021879b8cf3f"
+    },
+    {
+      "path": "metrics/api_test.json",
+      "sha256": "6d895d06b7ae190fdfc802f303ea27364194675583f007522acc9064d10d6b78"
+    },
+    {
+      "path": "metrics/audio_comparacion.png",
+      "sha256": "9fb4538f6e24e70dd595f549cb98d53955f442709d22c65d4e19ff76414d034d"
+    },
+    {
+      "path": "metrics/audio_comparison.csv",
+      "sha256": "2f1093eba461401f8e281dd1d63761a1a6d196751ab2ce9d95ed80e72dfd6643"
+    },
+    {
+      "path": "metrics/audio_details.csv",
+      "sha256": "7419fd7622ac6e8df3a90c4e2f9bb9cbca20af6ed684fa8a8a5b6938795c1a40"
+    },
+    {
+      "path": "metrics/audio_exploracion.png",
+      "sha256": "065567c5170072e2e2c2ce3e9ba74bdb8ae833792b670b5524e8be1c09ff63b2"
+    },
+    {
+      "path": "metrics/aumentacion.png",
+      "sha256": "11d137027d7eb46c19ea75aaf221a13d0e1ba142f9426fcd948838ffced9585b"
+    },
+    {
+      "path": "metrics/clima_comparacion.png",
+      "sha256": "c15f2490e9120fc7ad3d54d6aa9bead11a1d03433de8c99bacd0404df0c9ed12"
+    },
+    {
+      "path": "metrics/clima_exploracion.png",
+      "sha256": "7f1f1398febcafbcfe6ef3021df05a08673d9c79cef7de595b273fb9d13802be"
+    },
+    {
+      "path": "metrics/clima_residuos.csv",
+      "sha256": "7e96c9e7537cb8926fa30df21248a3065e44b71098e0aec319f2277eee7f52d1"
+    },
+    {
+      "path": "metrics/clima_residuos.png",
+      "sha256": "95d2441f7667d987be6e93d5ff3ae1357c49f13c57c69b8f685e90334a157da9"
+    },
+    {
+      "path": "metrics/climate_comparison.csv",
+      "sha256": "d796c35f6d9af86e0925e926a3c07c6dad951193ea64e276733393209a7789a6"
+    },
+    {
+      "path": "metrics/climate_test.png",
+      "sha256": "5e8b8493c9f3f6c6429885c14d53cf3991e6daa95e6fae4a5cc347b0ba20787c"
+    },
+    {
+      "path": "metrics/comparacion_imagen.png",
+      "sha256": "b29073d89d44f4c087f1d11430b6c86d44835c3b5f1c518738711d4c280f5090"
+    },
+    {
+      "path": "metrics/distribucion_dataset.csv",
+      "sha256": "6812b34df50df4d3cd5bf7a4987989b0ad0c105044c21edd2c46e95700618138"
+    },
+    {
+      "path": "metrics/distribucion_imagenes.png",
+      "sha256": "5cfa82cc6d59ed82bc8de1009e585cb860093a4f413acccf22b5eff4d6c78373"
+    },
+    {
+      "path": "metrics/finetuned_confusion.png",
+      "sha256": "717b8370f388d0be7d53b3fdb914f863e7e06cf00628c52b6efb6c0df86ae60d"
+    },
+    {
+      "path": "metrics/finetuned_history.csv",
+      "sha256": "c099297e005eb88c8544da3efd6528e004b8063172764d21b9b569aea22b2b05"
+    },
+    {
+      "path": "metrics/finetuned_learning.png",
+      "sha256": "af89b74c90990504988be5e4649f0571abd67947961c8cc0c7edbdee52bf37ac"
+    },
+    {
+      "path": "metrics/finetuned_report.json",
+      "sha256": "9578e84b1355c5675151d76cbbcefcf3dfcf5522c46dacf850bb624ffaa89c53"
+    },
+    {
+      "path": "metrics/frozen_confusion.png",
+      "sha256": "eabe7f4b9de2f98d4fb1ca4edc98dcfa011a69794c9b8deb83dbc3cf22a04265"
+    },
+    {
+      "path": "metrics/frozen_history.csv",
+      "sha256": "c93b94ad09224471ddfc9377f5eff5dcfb596c4365b71fed617fc5030050a3af"
+    },
+    {
+      "path": "metrics/frozen_learning.png",
+      "sha256": "fc02f33e11d61e5d77f890feb31bb81526c050dc31ce0b1e31701fd3e2ad2886"
+    },
+    {
+      "path": "metrics/frozen_report.json",
+      "sha256": "91b18d0016dcc61fa6c6c142ae021a6210613e704ccbfc5a3a71b6ecc418aadd"
+    },
+    {
+      "path": "metrics/image_comparison.csv",
+      "sha256": "35be89397b02805bc73883c252b9452bda8c85dca71c6ae12a1186350b316a83"
+    },
+    {
+      "path": "metrics/muestras_dataset.png",
+      "sha256": "2bc662bb4c6b1a2fa6708c47a2967133794727f781a4beec0bc132677089c24f"
+    },
+    {
+      "path": "metrics/nlp_comparacion.png",
+      "sha256": "c08ee9c3053f1e8403b57a8c9a1004af5d72775032fe31072ac98ad30f63499c"
+    },
+    {
+      "path": "metrics/nlp_comparison.csv",
+      "sha256": "f55a49449ac39b8f39e703563db55da9029d8a557191752aff3fa68fda79d8d2"
+    },
+    {
+      "path": "metrics/nlp_details.csv",
+      "sha256": "06b43b2dafca4f8af765543e7bfc2302cecc72814d22dcf987df4ec37820df64"
+    },
+    {
+      "path": "metrics/nlp_frecuencias.png",
+      "sha256": "8f1c3af29a978888d3bdde88c12e32e32647161092cdde1a19343b0c91be5f71"
+    },
+    {
+      "path": "metrics/plantvillage_excluidas.csv",
+      "sha256": "0e26de3c78441b55f815de57d0e064bd2b366a3084daeff77533198138a835cb"
+    },
+    {
+      "path": "metrics/plantvillage_manifest.csv",
+      "sha256": "de662a18992412090f6c5de83e97120d66b3de7d091a7d5e7c22963b9f12db77"
+    },
+    {
+      "path": "metrics/plantvillage_split_audit.json",
+      "sha256": "6211e8622aee182682ea5b49a30005aa792b99654f7c8dd2b04933844d4363cb"
+    },
+    {
+      "path": "metrics/plantvillage_test.csv",
+      "sha256": "da1c1498d0dd923c2920aa89964b20d38e6e2b3f111a57b2a28673276d4245f1"
+    },
+    {
+      "path": "metrics/plantvillage_train.csv",
+      "sha256": "7d19653f73bc40aa18bdc25221d405ee24e5bb850cb35d36578ef3f3c8ab0646"
+    },
+    {
+      "path": "metrics/plantvillage_validation.csv",
+      "sha256": "703187769c669391df53f876210a356a40cc6a29d2651ef33467255a3a045d65"
+    },
+    {
+      "path": "metrics/predicciones_imagen.png",
+      "sha256": "1d57f30a5b1413be8e74297eb3e6140ad98b6bb7a8284b0f659fcdb735e17ba4"
+    },
+    {
+      "path": "metrics/prueba_multimodal.json",
+      "sha256": "6d895d06b7ae190fdfc802f303ea27364194675583f007522acc9064d10d6b78"
+    },
+    {
+      "path": "metrics/scratch_confusion.png",
+      "sha256": "24b42559a9f9cfbc2cfc39d5b5cb2c332c5f15b6d673ba7955ce4cc69d741e7a"
+    },
+    {
+      "path": "metrics/scratch_history.csv",
+      "sha256": "8c9ea01f51c42f4ec8263fb81eab6dbdc65e03d1cfc9c3020f7ff1b2aab37015"
+    },
+    {
+      "path": "metrics/scratch_learning.png",
+      "sha256": "bf1949c9ee1102667821b8a3df800c2a75142250f485438cfbe99dcc04758afe"
+    },
+    {
+      "path": "metrics/scratch_report.json",
+      "sha256": "b618552d5df7a21186e73fc9d5ca850df60d1feaf425ed4a0e6d4c5c5800d6f8"
+    },
+    {
+      "path": "models/GRU.keras",
+      "sha256": "e80a969b40eb021c18d2835936e966943a6526c2677eb41299781e3fb369d0c4"
+    },
+    {
+      "path": "models/LSTM.keras",
+      "sha256": "9177189afcfb1d27ebd2ee4cebbd3de37051aa7b6e89f1fc7fbf40d10afb5066"
+    },
+    {
+      "path": "models/SimpleRNN.keras",
+      "sha256": "7a3006f736e9b87e7993fea5cee11eee8134dc5e1e839587dd70772c41b691fc"
+    },
+    {
+      "path": "models/bow.joblib",
+      "sha256": "de10770038c8e17024dc0d89abca5c852e9b07fbd7e648111cc9a9a5f5880149"
+    },
+    {
+      "path": "models/climate_config.json",
+      "sha256": "f3aa32a8b82247e07d2f360b2bc71038f0f8fec222eeb07ec4aa5cbb8c2c699d"
+    },
+    {
+      "path": "models/climate_scaler.joblib",
+      "sha256": "383c51c0b3fa438a29eb9e0a5271c2dfe3b5c447bc4f62293349bc240c3ce6af"
+    },
+    {
+      "path": "models/corpus.csv",
+      "sha256": "75f2f85da2d26c64789016904d615c36984d67c6018693d1e12981146ebc9509"
+    },
+    {
+      "path": "models/corpus_entidades.csv",
+      "sha256": "18a2058b5479efc6dd8bdfac3e1361a4a66555fbddbde94d7bea1b0f29595133"
+    },
+    {
+      "path": "models/embeddings.npy",
+      "sha256": "98e4931a67f2b730b7ad26487a260183acb4ef1320e1dd6c7ba2347212a6ef4a"
+    },
+    {
+      "path": "models/image_config.json",
+      "sha256": "1b582a3500a793b03ed3ba1a33df2b466f361410cd76df81ef04410500f8b9f3"
+    },
+    {
+      "path": "models/image_finetuned.keras",
+      "sha256": "c6325715ab9c26a91586b7de3f785c70bcff99416b8bee300cd77aec38445574"
+    },
+    {
+      "path": "models/image_frozen.keras",
+      "sha256": "e93da4d90b7c815faf37f8e01f0c4981c5e7da5a4358b7c7952f10e90e398f35"
+    },
+    {
+      "path": "models/image_scratch.keras",
+      "sha256": "6e4465b2895641f9aad3f6b5fb272fd3a267dfff4e1bd258d919a0a8eb423d7a"
+    },
+    {
+      "path": "models/tfidf.joblib",
+      "sha256": "10f590801d2ba521e5a3ab2baaa23f25ac1bdf1873ac9dfcf1d6270c690b4101"
+    },
+    {
+      "path": "requirements-observed.txt",
+      "sha256": "29870d4405fca1ff925f5174af56d3324b40fbf80dda3baddc2ca21352b44751"
+    }
+  ]
+}

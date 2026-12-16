@@ -1,0 +1,118 @@
+{
+  "estado_reporte": "completo",
+  "validacion_imagen": {
+    "estado": "valido",
+    "valido": true,
+    "mensaje": "Imagen compatible con una hoja de maíz.",
+    "categoria_clip": "maiz",
+    "puntuaciones_clip": {
+      "maiz": 0.9740497469902039,
+      "otra_hoja": 0.011009790934622288,
+      "sin_hoja": 0.014940491877496243
+    },
+    "margen_maiz": 4.177387237548828,
+    "nota": "Puntuaciones relativas a los textos de CLIP; no son probabilidades calibradas."
+  },
+  "validacion_audio": {
+    "estado": "valido",
+    "valido": true,
+    "mensaje": "Voz y transcripción compatibles con un reporte agrícola. Revisa el texto antes de usarlo.",
+    "duracion_s": 10.92,
+    "rms_dbfs": -21.59,
+    "fraccion_saturada": 0.0,
+    "segundos_voz": 10.2,
+    "fraccion_voz": 0.934,
+    "logprob_medio": -0.360374297059418,
+    "palabras": 23,
+    "ratio_compresion": 1.225,
+    "fraccion_palabra_dominante": 0.087,
+    "segmentos": [
+      {
+        "tokens_texto": 37,
+        "logprob_medio": -0.360374297059418
+      }
+    ]
+  },
+  "imagen": {
+    "clase": "Mancha gris",
+    "probabilidad": 0.9901013374328613,
+    "distribucion": {
+      "Mancha gris": 0.9901013374328613,
+      "Roya común": 2.6027244075521594e-06,
+      "Tizón foliar del norte": 0.00988702941685915,
+      "Sana": 9.030028195411433e-06
+    }
+  },
+  "reporte_transcrito": "En esta parcelada de maíz encontré manchas grises a las llanas entre las nerviuras de varias hojas. Quisiera saber qué enfermedad podría hacer.",
+  "consulta_integrada": "maíz Mancha gris ¿Qué síntomas foliares del maíz debo verificar? manchas grises En esta parcelada de maíz encontré manchas grises a las llanas entre las nerviuras de varias hojas. Quisiera saber qué enfermedad podría hacer.",
+  "entidades_reporte": {
+    "enfermedad": [],
+    "plaga": [],
+    "síntoma": [
+      "manchas grises"
+    ]
+  },
+  "metodo_recuperacion": "tfidf",
+  "referencias_SENASA": [
+    {
+      "documento": "SENASA_maiz_choclo.pdf",
+      "pagina": 10,
+      "texto": "medida de prevención y control se recomienda realizar aspersiones con agua y con jabón, realizar un adecuado manejo de la fertilización, además del riego.  Control de la fertilización de las plantas. Para el control de plagas de insectos, se recomienda la liberación de controladores biológicos, SENASA cuenta con una lista de controladores biológicos para el cultivo de maíz choclo, el cual podría ser constantemente actualizado (ver anexo A1). Los grupos de enfermedades que atacan al cultivo de maíz choclo son:  Enfermedades de hojas: Roya de la hoja ( Puccinia sorghi), Mancha negra de la hoja (Cercospora maydis ) y Mancha parda de las hojas ( Helminthosporium sp ), éstas generan manchas en las hojas que van oscureciéndose con el tiempo, la incidencia de la enfermedad se acentúa en condiciones de lluvia y altas temperaturas.  Enfermedades de los granos: Pudrición de granos (Fusarium moniliforme y Gibberella zeae) y",
+      "entidades": {
+        "enfermedad": [
+          "roya",
+          "cercospora",
+          "fusarium"
+        ],
+        "plaga": [],
+        "síntoma": []
+      },
+      "score": 0.13929397200539337
+    },
+    {
+      "documento": "SENASA_maiz_amarillo.pdf",
+      "pagina": 11,
+      "texto": "GUÍA PARA LA IMPLEMENTACIÓN DE BUENAS PRÁCTICAS AGRÍCOLAS PARA EL CULTIVO DE MAIZ AMARILLO DURO 10 Los grupos de enfermedades que atacan al cultivo de maíz son:  Enfermedades de hojas: Roya de la hoja ( Puccinia sorghi), Mancha negra de la hoja (Cercospora maydis ) y Mancha parda de las hojas ( Helminthosporium sp ), éstas generan manchas en las hojas que van oscureciéndose con el tiempo, la incidencia de la enfermedad se acentúa en condiciones de lluvia y altas temperaturas.  Enfermedades de los granos: Pudrición de granos (Fusarium moniliforme y Gibberella zeae) y Pudrición del tallo (Diplodia zeae), estas enfermedades al atacar las mazorcas hacen que éstas no tengan valor comercial. Durante las primeras semanas de instalado el campo, el maíz puede sufrir el ataque de hongos ya sea a nivel de semillas o plántulas recién emergidas ocasionando los siguientes síntomas:  Fallas en la emergencia ",
+      "entidades": {
+        "enfermedad": [
+          "roya",
+          "cercospora",
+          "fusarium"
+        ],
+        "plaga": [],
+        "síntoma": []
+      },
+      "score": 0.13552596949016477
+    },
+    {
+      "documento": "SENASA_maiz_choclo.pdf",
+      "pagina": 9,
+      "texto": "cebada, entre otros. En el maíz el mayor daño se presenta desde la emergencia hasta que tiene aproximadamente 15 cm. Los diferentes estadios de las larvas se alimentan de los tallos, ocasionando que los cogollos se marchiten y las plantas se tumben.  Insectos masticadores de hojas “Escarabajo verdes de las hojas o loritos masticadores de las hojas” ( Diabrotica decempunctata, Diabrotica sicuanica, Diabrotica viridula, Diabrotica spp), los principales daños se observan cuando las plantas de maíz están pequeñas, generan orificios en las hojas que hacen que la planta retrase su crecimiento.  Cogollero del maíz (Spodoptera frugiperda, Copitarsia turbata), el principal daño de estos insectos es que cortan las plantas cuando son tiernas, el daño sigue hasta la etapa de floración de la planta de maíz.  Picadores chupadores de la savia como Cigarritas ( Dalbulos maidis de la familia Delphacidae y Perigrinus maidis ), el problema radica en",
+      "entidades": {
+        "enfermedad": [],
+        "plaga": [
+          "cogollero"
+        ],
+        "síntoma": []
+      },
+      "score": 0.09144181916723529
+    }
+  ],
+  "clima": {
+    "fecha": "2026-01-01",
+    "temperatura_media_C": 7.59,
+    "fuente": "NASA POWER",
+    "modelo": "GRU",
+    "ultimo_dato": "2025-12-31",
+    "alcance": "Predicción del día posterior al último dato disponible. No necesariamente es un pronóstico actual."
+  },
+  "advertencia": "Orientación académica. Filtros no calibrados; confirma especie, síntomas y transcripción. El clima es contexto independiente.",
+  "audio_prueba": {
+    "archivo": "sintetico_02.wav",
+    "procedencia": "sintetico"
+  },
+  "imagen_prueba": {
+    "archivo": "3e21011f-edbd-4a4a-ae6d-16e08552169a___RS_GLSp 7310.JPG",
+    "procedencia": "PlantVillage test reservado"
+  }
+}

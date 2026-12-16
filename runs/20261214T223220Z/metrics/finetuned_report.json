@@ -1,0 +1,39 @@
+{
+  "Mancha gris": {
+    "precision": 0.8389830508474576,
+    "recall": 0.9252336448598131,
+    "f1-score": 0.88,
+    "support": 107.0
+  },
+  "Roya común": {
+    "precision": 0.9908256880733946,
+    "recall": 0.9953917050691244,
+    "f1-score": 0.993103448275862,
+    "support": 217.0
+  },
+  "Tizón foliar del norte": {
+    "precision": 0.9569377990430622,
+    "recall": 0.9090909090909091,
+    "f1-score": 0.9324009324009324,
+    "support": 220.0
+  },
+  "Sana": {
+    "precision": 0.9959839357429718,
+    "recall": 0.992,
+    "f1-score": 0.9939879759519038,
+    "support": 250.0
+  },
+  "accuracy": 0.9609571788413098,
+  "macro avg": {
+    "precision": 0.9456826184267215,
+    "recall": 0.9554290647549617,
+    "f1-score": 0.9498730891571746,
+    "support": 794.0
+  },
+  "weighted avg": {
+    "precision": 0.9625978091660217,
+    "recall": 0.9609571788413098,
+    "f1-score": 0.9613207145995504,
+    "support": 794.0
+  }
+}

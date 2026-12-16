@@ -1,0 +1,13 @@
+{
+  "original_train": 3058,
+  "original_test": 794,
+  "overlapping_group_ids": 216,
+  "excluded_train_images": 279,
+  "train": 2216,
+  "validation": 563,
+  "test": 794,
+  "seed": 42,
+  "quick": false,
+  "method": "official test retained; matching inferred group IDs excluded from training; class-wise group split for validation",
+  "limitation": "disjoint inferred identifiers do not prove independence of all physical leaves"
+}

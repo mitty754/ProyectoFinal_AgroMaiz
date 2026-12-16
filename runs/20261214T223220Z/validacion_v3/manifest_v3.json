@@ -1,0 +1,60 @@
+{
+  "version": "3.0",
+  "experiment_base": "20261214T223220Z",
+  "packages": {
+    "tensorflow": "2.21.0",
+    "torch": "2.14.1+cu130",
+    "transformers": "4.57.6",
+    "gradio": "5.50.0",
+    "webrtcvad-wheels": "2.0.14.post1",
+    "numpy": "2.4.6",
+    "pandas": "2.2.3"
+  },
+  "image_model": "image_finetuned.keras",
+  "climate_model": "GRU",
+  "climate_source": "NASA POWER",
+  "filters": {
+    "clip_model": "openai/clip-vit-base-patch32",
+    "clip_margin": 1.0,
+    "clip_min_group_score": 0.45,
+    "min_image_side": 48,
+    "min_spatial_std": 2.0,
+    "min_disease_score": 0.6,
+    "max_audio_seconds": 60,
+    "min_audio_seconds": 1.0,
+    "min_rms_dbfs": -50.0,
+    "min_voice_seconds": 0.6,
+    "min_voice_fraction": 0.1,
+    "vad_mode": 2,
+    "min_mean_logprob": -1.0,
+    "min_words": 2,
+    "max_compression_ratio": 2.4,
+    "max_word_fraction": 0.65,
+    "whisper_model": "openai/whisper-small",
+    "chunk_seconds": 25
+  },
+  "calibrated": false,
+  "source_manifest_sha256": "875ed0c8cb9af364f45bcd66f37e3a2e3073ebf737d4650145ca3a9f332b27e1",
+  "artifacts": [
+    {
+      "path": "api_test_v3.json",
+      "sha256": "bb8d496b7c1afb6916e355e06645d2bd48d35de5d2cb9be74ca271abccab989c"
+    },
+    {
+      "path": "config_validadores.json",
+      "sha256": "aca0205514e262dea4e12db23d02723093c92fd9576349d1299284589d420f05"
+    },
+    {
+      "path": "prueba_multimodal_v3.json",
+      "sha256": "ead1871067947857c6464ef335a1c592cfd3c723df321dc162b1b135fd7d8502"
+    },
+    {
+      "path": "prueba_rechazo_v3.json",
+      "sha256": "7ed86597fe8d18c7ccdd1a247ea44433bb9d59d4b315a59faeb4b0110734ddf4"
+    },
+    {
+      "path": "pruebas_validadores.csv",
+      "sha256": "fd1e290a8ef4d2a4ba693167955235eaf4b4126e0583e83d96bea1eda0bb1edc"
+    }
+  ]
+}

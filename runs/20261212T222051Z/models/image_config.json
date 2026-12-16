@@ -1,0 +1,10 @@
+{
+  "labels": [
+    "Mancha gris",
+    "Roya común",
+    "Tizón foliar del norte",
+    "Sana"
+  ],
+  "size": 160,
+  "selected": "image_finetuned.keras"
+}
